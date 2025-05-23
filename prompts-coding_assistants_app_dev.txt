@@ -1,0 +1,116 @@
+#######################################################
+#######################################################
+############    COPYRIGHT - DATA SOCIETY   ############
+#######################################################
+#######################################################
+
+## Generative AI for Application Development - 1 ##
+
+
+
+Slide 10: Generating the project structure         
+=================================================
+Create a Flask project structure for a Virtual Pet Care web app.  
+The app should allow users to add, update, and remove pets while tracking feeding, grooming, and vet visits.  
+Generate a beginner-friendly single-page project structure.
+
+
+
+Slide 13: Clone a GitLab repository using VS Code       
+=================================================
+1. Public repo HTTPS link
+https://gitlab.com/naveen0821/virtual-pet-care.git
+
+Slide 21: Front-end script: boilerplate code generation (cont'd)
+================================================================
+
+Generate the basic HTML structure for a pet care app using Bootstrap. It should include:
+- The basic structure of an HTML document.
+- Bootstrap links for CSS and JS.
+- A container to hold content.
+
+
+#######################################################
+####  CONGRATULATIONS ON COMPLETING THIS MODULE!   ####
+#######################################################
+
+
+#######################################################
+#######################################################
+############    COPYRIGHT - DATA SOCIETY   ############
+#######################################################
+#######################################################
+
+## Generative AI for Application Development - 2 ##
+
+Slide 9:Code Suggestion for route: add_pet
+=================================================================
+
+# Create a Flask app using SQLAlchemy and Flask-Migrate with SQLite. db and Pet are already defined in models.py. In app.py, import them, configure the app, call db.init_app(app), and create tables using db.create_all() inside app.app_context(). Add routes: '/' to list pets (index.html) and '/add_pet' for GET/POST to add a pet (name, breed, age) and redirect. Skip validation.
+
+Slide 13: installing dependencies        
+=================================================
+1. Create a virtual environment with the name pet-care
+
+python3 -m venv pet-care
+
+2. activate virtual environment(macOS)
+
+source pet-care/bin/activate
+
+
+3. activate virtual environment(windows)
+
+pet-care\Scripts\activate
+
+
+4. Finally, install the dependencies from requirements.txt
+
+pip install -r requirements.txt
+
+
+
+Slide 14: Database migrations
+=================================================
+1. Creates a new migrations/ directory with scripts and configurations to manage database changes.
+
+flask db init 
+
+2. Scans the models.py file and detects the structure of the defined Pet model. 
+
+flask db migrate -m "Initial migration"
+
+3. Executes the migration script.
+
+flask db upgrade
+
+
+
+Slide 15: Run the application locally       
+=================================================
+1. Run the application locally using the command below
+
+python -m flask run
+
+2. If the above command is not able to locate the application file
+
+export FLASK_APP=app.py
+
+
+Slide 19:Adding inline comments for each line of code
+========================================================================
+
+# comment each line of code below
+
+Slide 29:Running test cases
+========================================================================
+1. Running the test case
+
+python -m pytest
+
+
+
+#######################################################
+####  CONGRATULATIONS ON COMPLETING THIS MODULE!   ####
+#######################################################
+
