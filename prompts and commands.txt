@@ -8,7 +8,7 @@
 
 
 
-Slide 10: Generating the project structure         
+Lab 1: Generate the project structure
 =================================================
 Create a Flask project structure for a Virtual Pet Care web app.  
 The app should allow users to add, update, and remove pets while tracking feeding, grooming, and vet visits.  
@@ -16,12 +16,12 @@ Generate a beginner-friendly single-page project structure.
 
 
 
-Slide 13: Clone a GitLab repository using VS Code       
+Lab 2: Clone the course repository
 =================================================
 1. Public repo HTTPS link
-https://gitlab.com/naveen0821/virtual-pet-care.git
+https://github.com/DataSocietyTraining/virtual-pet-care.git
 
-Slide 21: Front-end script: boilerplate code generation (cont'd)
+Lab 3: Generate front-end boilerplate code
 ================================================================
 
 Generate the basic HTML structure for a pet care app using Bootstrap. It should include:
@@ -43,12 +43,12 @@ Generate the basic HTML structure for a pet care app using Bootstrap. It should 
 
 ## Generative AI for Application Development - 2 ##
 
-Slide 9:Code Suggestion for route: add_pet
+Lab 2: Generate the add_pet route with code completions
 =================================================================
 
 # Create a Flask app using SQLAlchemy and Flask-Migrate with SQLite. db and Pet are already defined in models.py. In app.py, import them, configure the app, call db.init_app(app), and create tables using db.create_all() inside app.app_context(). Add routes: '/' to list pets (index.html) and '/add_pet' for GET/POST to add a pet (name, breed, age) and redirect. Skip validation.
 
-Slide 13: installing dependencies        
+Lab 2: Install dependencies
 =================================================
 1. Create a virtual environment with the name pet-care
 
@@ -70,7 +70,7 @@ pip install -r requirements.txt
 
 
 
-Slide 14: Database migrations
+Lab 2: Database migrations
 =================================================
 1. Creates a new migrations/ directory with scripts and configurations to manage database changes.
 
@@ -86,7 +86,7 @@ flask db upgrade
 
 
 
-Slide 15: Run the application locally       
+Lab 2: Run the application locally
 =================================================
 1. Run the application locally using the command below
 
@@ -97,12 +97,22 @@ python -m flask run
 export FLASK_APP=app.py
 
 
-Slide 19:Adding inline comments for each line of code
+Lab 3: Add inline comments to add_pet
 ========================================================================
 
-# comment each line of code below
+Add a comment to each line of code
 
-Slide 29:Running test cases
+Lab 4: Refactor the add_pet route
+========================================================================
+
+Refactor this route to make it easier to read: collect the form fields in a dictionary and create the Pet from it. Keep the behavior the same.
+
+Lab 5: Generate tests for add_pet
+========================================================================
+
+/tests for the add_pet route using pytest
+
+Lab 5: Run the tests
 ========================================================================
 1. Running the test case
 
